@@ -7,6 +7,13 @@ import "swiper/css";
 import { carouselHomeImages } from "../../services/carouselHome";
 
 export default function Home() {
+  // só 10 imagens fake pra dar um visual
+  const imagens = Array.from({ length: 10 }).map((_, i) => ({
+    id: i,
+    url: `https://picsum.photos/800/400?random=${i + 1}`,
+    legenda: `Arte de Rua ${i + 1}`,
+  }));
+
   return (
     <Container sx={{ py: 4 }}>
       <Box
