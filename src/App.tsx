@@ -6,7 +6,6 @@ import Documentario from "./pages/Documentario/Documentario";
 import Sobre from "./pages/Sobre/Sobre";
 import Contato from "./pages/Contato/Contato";
 
-
 export default function App() {
   return (
     <Router>
